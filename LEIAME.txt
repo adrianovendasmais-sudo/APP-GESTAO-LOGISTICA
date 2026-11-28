@@ -1,0 +1,18 @@
+Atualização do app da Logística (versão PWA / GitHub + Cloudflare)
+
+Suba para o GitHub SOMENTE estes 2 arquivos, substituindo os que já existem na raiz do repositório:
+  - index.html
+  - sw.js
+Os ícones, manifest.webmanifest, config.js e api-shim.js continuam os mesmos.
+
+No Google Apps Script: cole o Code.gs (apague tudo antes), salve e faça
+Implantar > Gerenciar implantações > editar > Nova versão > Implantar.
+Seus dados (aba Storage da planilha) não são alterados.
+
+Depois de entrar, vá em Usuários e marque as abas de cada usuário (as novas abas: Dashboard,
+Pessoal, Frota, Consumo, Inventário, Mudança CD, Recebimento, Pedidos, Separadores,
+Conferentes, Arquivos, Frequência). O usuário "agendamento" continua só com Bloco de Notas e Alertas.
+
+ÍCONE NOVO (logo PB Plast Atacado): suba também estes 5 arquivos para a raiz do repositório,
+substituindo os atuais: icon-192.png, icon-512.png, maskable-512.png, apple-touch-icon.png, favicon-32.png.
+Depois, no celular, remova o app instalado e instale de novo para o ícone novo aparecer.
