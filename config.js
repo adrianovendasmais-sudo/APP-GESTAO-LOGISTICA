@@ -1,3 +1,2 @@
-// COLE AQUI a URL da sua implantação do Apps Script (termina em /exec).
-// Apps Script > Implantar > Gerenciar implantações > copiar "URL do app da Web".
-window.PB_API_URL = 'COLE_AQUI_A_URL_DO_APPS_SCRIPT/exec';
+// URL da implantação do Apps Script (app da Web).
+window.PB_API_URL = 'https://script.google.com/macros/s/AKfycbx2-mt3cjpjZ5QxVl7z0HuiKnMEXgp8KHn-csAIa2ZzNU0vlUIqUKQzJsAQ0T9mfA/exec';
